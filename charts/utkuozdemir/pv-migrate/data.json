@@ -4,7 +4,7 @@
   "repo": "utkuozdemir/pv-migrate",
   "observedSince": "2026-08-13",
   "prefixTruncated": false,
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-03",
   "points": [
     {
       "date": "2019-03-05",
@@ -5224,6 +5224,10 @@
     },
     {
       "date": "2026-12-01",
+      "stars": 2444
+    },
+    {
+      "date": "2026-12-03",
       "stars": 2444
     }
   ]
