@@ -4,7 +4,7 @@
   "repo": "utkuozdemir/gh-star-charts",
   "observedSince": "2026-08-13",
   "prefixTruncated": false,
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-07",
   "points": [
     {
       "date": "2026-08-13",
@@ -464,6 +464,10 @@
     },
     {
       "date": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "date": "2026-12-07",
       "stars": 1
     }
   ]
