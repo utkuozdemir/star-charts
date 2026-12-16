@@ -4,7 +4,7 @@
   "repo": "utkuozdemir/nvidia_gpu_exporter",
   "observedSince": "2026-08-13",
   "prefixTruncated": false,
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-16",
   "points": [
     {
       "date": "2021-06-12",
@@ -4280,6 +4280,10 @@
     },
     {
       "date": "2026-12-14",
+      "stars": 1611
+    },
+    {
+      "date": "2026-12-16",
       "stars": 1611
     }
   ]
